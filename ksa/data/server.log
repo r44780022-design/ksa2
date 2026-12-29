@@ -1,0 +1,35 @@
+[2026-12-28T14:47:36.725274+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T14:51:49.699120+00:00] [INFO] QUOTE SAVED KAH-20261228-8608 | QA Check Co | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T15:06:17.569367+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T15:19:51.787674+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T15:20:57.874080+00:00] [INFO] QUOTE SAVED KAH-20261228-ACB8 | Test User | Riyadh | Quick Message | att=no | smtp=not_configured
+[2026-12-28T15:24:02.706517+00:00] [INFO] QUOTE SAVED KAH-20261228-EF78 | rehaanb | wjdkwejdb ewdjshd | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T18:51:31.610937+00:00] [INFO] QUOTE SAVED KAH-20261228-86CB | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T18:56:27.028823+00:00] [INFO] QUOTE SAVED KAH-20261228-E4A8 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T18:57:23.741040+00:00] [INFO] QUOTE SAVED KAH-20261228-F270 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:03:40.247811+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T19:04:30.741167+00:00] [INFO] QUOTE SAVED KAH-20261228-AD5F | Mobile QA Co | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:17:08.488284+00:00] [INFO] QUOTE SAVED KAH-20261228-DF3A | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:20:49.729408+00:00] [INFO] QUOTE SAVED KAH-20261228-F1B3 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:26:10.359300+00:00] [INFO] QUOTE SAVED KAH-20261228-B474 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:29:33.713023+00:00] [INFO] QUOTE SAVED KAH-20261228-DF70 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:32:01.014064+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T19:34:47.129745+00:00] [INFO] QUOTE SAVED KAH-20261228-B339 | Mobile QA Co | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:35:05.167189+00:00] [INFO] QUOTE SAVED KAH-20261228-307C | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:39:38.376897+00:00] [INFO] QUOTE SAVED KAH-20261228-F70E | Mobile QA Co | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:45:32.948800+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T19:46:57.184701+00:00] [INFO] QUOTE SAVED KAH-20261228-6064 | Mobile QA Co | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:47:12.727201+00:00] [INFO] QUOTE SAVED KAH-20261228-CC37 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T19:58:45.049540+00:00] [INFO] QUOTE SAVED KAH-20261228-059E | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:03:29.789701+00:00] [INFO] QUOTE SAVED KAH-20261228-3C72 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:13:14.099402+00:00] [INFO] QUOTE SAVED KAH-20261228-E14C | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:18:27.704399+00:00] [INFO] QUOTE SAVED KAH-20261228-3A1E | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:24:23.209778+00:00] [INFO] QUOTE SAVED KAH-20261228-02BD | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:36:58.847594+00:00] [INFO] QUOTE SAVED KAH-20261228-82A1 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:40:58.923437+00:00] [INFO] QUOTE SAVED KAH-20261228-CDE5 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:43:57.738510+00:00] [INFO] QUOTE SAVED KAH-20261228-5251 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T20:48:36.094563+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-28T20:49:26.488472+00:00] [INFO] QUOTE SAVED KAH-20261228-4465 | PW Corp | Riyadh | HVACR Maintenance | att=no | smtp=not_configured
+[2026-12-28T21:31:03.063836+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8766 (SQLite ready, SMTP configured: False)
+[2026-12-29T09:05:55.151189+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
+[2026-12-29T13:26:18.367436+00:00] [INFO] Khubra Al Hawa server listening on http://localhost:8000 (SQLite ready, SMTP configured: False)
